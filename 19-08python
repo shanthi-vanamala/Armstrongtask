@@ -1,0 +1,22 @@
+# reduce functiontools import
+# print(reduce(lambda a,b:[1,2,3,3,-3,6,11]))
+# print(reduce(lambda a,b: a if a > b==0 else  b,[1,2,3,4,-3,6,11]))
+for i in range(n):
+    print(num1)
+    third_num=num1 + num2
+    num1=num2
+    num2=third_num
+
+for i in range(n):
+        print(num1)
+        num1=num2
+        num2=num1+num2
+
+for i in range (n):
+      print(num1)
+      num1,num2=num1 + num2
+
+#armstrong
+
+
+
